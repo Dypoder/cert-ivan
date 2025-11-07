@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Костючик Іван Іванович — Сертифікат</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #f8fafc;
+      padding: 40px 16px;
+      margin: 0;
+    }
+    .card {
+      max-width: 800px;
+      background: #fff;
+      margin: auto;
+      border-radius: 16px;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+      padding: 32px;
+    }
+    h1 {
+      font-size: 28px;
+      margin-bottom: 8px;
+      color: #111;
+    }
+    p.lead {
+      font-size: 17px;
+      margin-bottom: 24px;
+      color: #333;
+    }
+    a.btn {
+      display: inline-block;
+      background: #2563eb;
+      color: #fff;
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    a.btn:hover {
+      background: #1d4ed8;
+    }
+    iframe {
+      margin-top: 24px;
+      width: 100%;
+      height: 700px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+    }
+    p.note {
+      color: #666;
+      font-size: 13px;
+      margin-top: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Костючик Іван Іванович</h1>
+    <p class="lead">Особиста сторінка підтвердження сертифікату. Нижче — посилання на офіційний бейдж Credly.</p>
+
+    <a class="btn" href="https://www.credly.com/badges/06f01b35-205f-4b51-96a0-15eef0ef4829" target="_blank" rel="noopener noreferrer">
+      Переглянути оригінальний бейдж на Credly
+    </a>
+
+    <iframe src="https://www.credly.com/badges/06f01b35-205f-4b51-96a0-15eef0ef4829"></iframe>
+
+    <p class="note">⚠️ Ця сторінка не змінює дані Credly. Вона лише відображає потрібне ім’я для презентацій та зручності доступу.</p>
+  </div>
+</body>
+</html>
+
+
+
